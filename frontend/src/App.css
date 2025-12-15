@@ -1,0 +1,12 @@
+.todo-item {
+  transition: all 0.3s ease;
+}
+
+.todo-item.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.todo-item:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
